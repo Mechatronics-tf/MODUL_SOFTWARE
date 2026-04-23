@@ -20,8 +20,8 @@ In Assignment 4, you will create a personal portfolio website using HTML, CSS, a
 
 ## Timeline
 
-- **Start Date**: August 12, 2024
-- **End Date**: August 19, 2024, at 3:00 PM WIB
+- **Start Date**: May 12, 2026
+- **End Date**: May 19, 2026, at 3:00 PM WIB
 
 ## Submission
 

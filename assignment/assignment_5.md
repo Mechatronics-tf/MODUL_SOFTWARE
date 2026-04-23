@@ -17,8 +17,8 @@ In Assignment 5, you will implement the frontend of your project designed in Ass
 
 ## Timeline
 
-- **Start Date**: August 22, 2024
-- **End Date**: August 30, 2024, at 3:00 PM WIB
+- **Start Date**: May 22, 2026
+- **End Date**: May 30, 2026, at 3:00 PM WIB
 
 ## Submission
 

@@ -2,6 +2,8 @@
 
 Welcome to the Academy 2024 assignment repository. This repository contains information about assignments and the procedure for submitting tasks for Academy 2024 participants.
 
+Program Timeline: **April 2026 - June 2026**
+
 ## Table of Contents
 - [Assignment Information](#assignment-information)
 - [How to Submit Assignments](#how-to-submit-assignments)

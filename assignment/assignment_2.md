@@ -16,8 +16,8 @@ In Assignment 2, you will work in your assigned groups to design a website based
 
 ## Timeline
 
-- **Start Date**: July 29, 2024
-- **End Date**: August 2, 2024, at 3:00 PM WIB
+- **Start Date**: April 29, 2026
+- **End Date**: May 2, 2026, at 3:00 PM WIB
 
 ## Submission
 

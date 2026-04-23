@@ -17,8 +17,8 @@ In Assignment 7, you will integrate PHP and MySQL into the backend of your proje
 
 ## Timeline
 
-- **Start Date**: September 18, 2024
-- **End Date**: October 9, 2024, at 3:00 PM WIB
+- **Start Date**: June 12, 2026
+- **End Date**: June 25, 2026, at 3:00 PM WIB
 
 ## Submission
 

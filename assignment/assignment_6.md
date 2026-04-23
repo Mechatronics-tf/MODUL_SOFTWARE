@@ -18,8 +18,8 @@ In Assignment 6, you will collaborate with your group to design the database str
 
 ## Timeline
 
-- **Start Date**: September 2, 2024
-- **End Date**: September 11, 2024, at 3:00 PM WIB
+- **Start Date**: June 2, 2026
+- **End Date**: June 11, 2026, at 3:00 PM WIB
 
 ## Submission
 

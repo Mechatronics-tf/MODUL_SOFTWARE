@@ -2,7 +2,7 @@
 
 ## Description
 
-Welcome to the first assignment for Academy 2024. This assignment focuses on setting up the essential tools and accounts that you will need throughout the program. Please ensure that you complete all the tasks before the first meeting on July 29, 2024.
+Welcome to the first assignment for Academy 2024. This assignment focuses on setting up the essential tools and accounts that you will need throughout the program. Please ensure that you complete all the tasks before the first meeting on April 29, 2026.
 
 ## Tasks
 
@@ -16,7 +16,7 @@ Welcome to the first assignment for Academy 2024. This assignment focuses on set
 
 ## Deadline
 
-All tasks must be completed before the first meeting on **July 29, 2024**.
+All tasks must be completed before the first meeting on **April 29, 2026**.
 
 ## Submission
 

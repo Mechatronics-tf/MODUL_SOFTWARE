@@ -24,8 +24,8 @@ In Assignment 3, you will complete several tasks to set up your GitHub repositor
 
 ## Timeline
 
-- **Start Date**: August 5, 2024
-- **End Date**: August 9, 2024, at 3:00 PM WIB
+- **Start Date**: May 5, 2026
+- **End Date**: May 9, 2026, at 3:00 PM WIB
 
 ## Submission
 
